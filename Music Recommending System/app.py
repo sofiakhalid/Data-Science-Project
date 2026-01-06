@@ -1,15 +1,7 @@
 import streamlit as st
 import pickle
-
-import os
-
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-file_path = os.path.join(BASE_DIR, "songs_df.pkl")
-
-df = pickle.load(open(file_path, "rb"))
-
-
-df = pickle.load(open('songs_df.pkl', 'rb'))
+    
+df = pickle.load(open('Music Recommending System/songs_df.pkl', 'rb'))
 similarity = pickle.load(open('similarity.pkl', 'rb'))
 
 st.title('🎵 Music Recommendation System')
@@ -67,3 +59,4 @@ if st.button('Recommend'):
             st.write(item["artist"])
 
         st.write("---")
+
