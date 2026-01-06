@@ -2,7 +2,7 @@ import streamlit as st
 import pickle
     
 df = pickle.load(open('Music Recommending System/songs_df.pkl', 'rb'))
-similarity = pickle.load(open('similarity.pkl', 'rb'))
+similarity = pickle.load(open('Music Recommending System/similarity.pkl', 'rb'))
 
 st.title('🎵 Music Recommendation System')
 
@@ -59,4 +59,5 @@ if st.button('Recommend'):
             st.write(item["artist"])
 
         st.write("---")
+
 
